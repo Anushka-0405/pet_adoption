@@ -1,0 +1,148 @@
+<?php
+session_start();
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Paws Adoption</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero-header">
+    
+  <h1>🐶 ADOPT A FRIEND...</h1>
+  <p>Find your forever friend</p>
+  <!--   <nav class="nav-tabs">
+  <a href="login.html" class="tab active">Log-In</a>
+  <a href="about.html" class="tab">About</a>
+  <a href="pets.php" class="tab">Pets</a>
+  <a href="adoption.html" class="tab">Adoption</a>
+  <a href="Appointment.html" class="tab">Appointment</a>
+  <a href="Donate.html" class="tab">Donate</a>
+  <a href="contact.html" class="tab">Contact</a>
+</nav> -->
+
+<nav class="nav-tabs">
+
+<?php if(isset($_SESSION['user_name'])) { ?>
+
+<span style="color:white;font-size:18px;">
+Welcome <?php echo $_SESSION['user_name']; ?> 🐾
+</span>
+
+<a href="logout.php" class="tab">Logout</a>
+
+<?php } else { ?>
+
+<a href="login.html" class="tab active">Log-In</a>
+
+<?php } ?>
+
+<a href="about.html" class="tab">About</a>
+<a href="pets.php" class="tab">Pets</a>
+<a href="adoption.html" class="tab">Adoption</a>
+<a href="Appointment.html" class="tab">Appointment</a>
+<a href="Donate.html" class="tab">Donate</a>
+<a href="contact.html" class="tab">Contact</a>
+<a href="admin_login.php" class="tab">Admin Panel</a>
+
+
+</nav>
+
+</header>
+
+<marquee behavior="scroll" direction="left" scrollamount="6">
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/037/128/942/small/ai-generated-happy-little-orange-havanese-puppy-dog-and-cat-are-sitting-in-the-grass-photo.jpg" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSye0sJCK9iAdFEAyOCstyDNlfJ1j6m7R2_3A&s" width="500" height="350">
+    <img src="https://t3.ftcdn.net/jpg/06/04/77/02/360_F_604770235_WZiPKxWwQUWBSERUaBEjsPPr4zDPF53E.jpg" width="500" height="350">
+    <img src="https://www.shutterstock.com/image-photo/dog-cat-share-playful-adventure-600nw-2432338839.jpg" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDqqKSzIKBLl-vEJip3FAKaRGbQLct4vPp9A&s" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXUm5fqPjYJ1ZQPiPphFH0BocpO412ECODSw&s" width="500" height="350">
+    <img src="https://t3.ftcdn.net/jpg/04/18/06/84/360_F_418068474_VIWD3loz21dusicbe43VnAsAc9uZudyF.jpg" width="500" height="350">
+    <img src="https://img.freepik.com/premium-photo/brown-bengal-cat-border-collie-dog-panting-with-happy-expression-together-yellow_191971-28579.jpg?semt=ais_hybrid&w=740&q=80" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOWor1-Jr_vCNsCKsTBaTEzS4mKVLbVBgFg&s" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOXV5_T8su2r6iKx1SIvDMl7NvMzelI3DC9g&s" width="500" height="350">
+    <img src="https://thumbs.dreamstime.com/b/cute-dog-cat-together-white-background-358265980.jpg" width="500" height="350">
+    <img src="https://i.pinimg.com/736x/66/3e/c0/663ec0d76d5709f2b36a0d950fed70ce.jpg" width="500" height="350">
+    <img src="https://thumbs.dreamstime.com/b/portrait-happy-dog-cat-looking-camera-isolated-transparent-background-friendly-pets-look-very-404365126.jpg" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWei-rWrKX-I_UZ6P3bKXbVNnKc-3haQpZGA&s" width="500" height="350">
+    <img src="https://img.freepik.com/free-photo/african-spurred-tortoise-grass_167946-113.jpg?semt=ais_hybrid&w=740&q=80" width="500" height="350">
+    <img src="https://oshiprint.in/image/cache/catalog/poster/new/mqp348-320x320w.jpeg.webp" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVqUCJokc0s-giPC1CGe0Q6FLIfi2Gli1CGA&s" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ2RjEB-QOABwi4N5HGqlHXbpcvs0qFXv13Q&s" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRxxlPovN5VYaEtqjgxkTD2yjo6cydQtmhFw&s" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXeF_dsTLiLtSQ6ftjHIHiXyvZ9ZTLu54ayQ&s" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUv7pxNTNCXV6qvtCYOYxpIMEp5hcQPro_AA&s" width="500" height="350">
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/047/072/816/small/two-birds-on-a-branch-gazing-at-each-other-in-a-natural-setting-photo.jpeg" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU-jHaW5zNowLMuqfkQpuoAVn_HHEMumz_tA&s" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWlHMK23eS596S_zZRuBeOhBZRMCvvQhxmrA&s" width="500" height="350">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBe3l35pVXMYpx50gqiuKi4KN7p5ix71-NkQ&s" width="500" height="350">
+</marquee>
+
+
+ <style>
+    body {
+        background-color: black; 
+      background-image: url("https://as1.ftcdn.net/jpg/02/78/48/72/1000_F_278487297_Gxt9t85Qv4PmCsPZdwB8pH5KkBq5nY0t.jpg");
+      background-size: 100% 100%;       /* makes it fill the screen */
+     background-repeat: no-repeat;
+     background-position: center;
+     margin: 0;
+     height: 100vh;
+    }
+  </style>
+
+
+
+<section class="about-section" id="about">
+  <div class="container">
+    <h2>About Our Pet Adoption System</h2>
+    <p>
+      Welcome to our Pet Adoption Management System! This platform connects loving families with pets in need of a home.
+      It also helps shelters manage pet details, adoption requests, and appointments efficiently.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Objectives</h3>
+        <ul>
+          <li>Provide a safe and easy adoption process</li>
+          <li>Help shelters manage pet information efficiently</li>
+          <li>Reduce the time pets stay in shelters</li>
+          <li>Create a trusted platform for adoption applications</li>
+          <li>Maintain pet health records and adoption history</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Features</h3>
+        <ul>
+          <li>Browse pets by type, age, and breed</li>
+          <li>View pet profiles with photos and details</li>
+          <li>Apply online for adoption</li>
+          <li>Schedule appointments for visits</li>
+          <li>Track adoption request status</li>
+          <li>Admin dashboard for shelter staff</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>How It Works</h3>
+        <ol>
+          <li>Browse pets available for adoption</li>
+          <li>Choose a pet and view its profile</li>
+          <li>Submit an adoption request</li>
+          <li>Schedule a visit with the shelter</li>
+          <li>Complete the adoption process</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>

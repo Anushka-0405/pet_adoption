@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Donate</title>
+<link rel="stylesheet" href="donate.css">
+</head>
+
+<body>
+
+<a href="index.html" class="register-top-btn">Home</a>
+
+<header>
+<h1>Support Our Shelter</h1>
+<p>Your donation helps us care for pets in need</p>
+</header>
+
+<main class="container">
+
+<section class="donation-info">
+
+<div class="info-card">
+<h3>🐾 Food & Care</h3>
+<p>Your donation helps provide nutritious food and daily care for rescued pets.</p>
+</div>
+
+<div class="info-card">
+<h3>🏥 Medical Support</h3>
+<p>Funds are used for vaccinations, treatments, and emergency care.</p>
+</div>
+
+<div class="info-card">
+<h3>🏠 Shelter & Comfort</h3>
+<p>Help us maintain a safe, clean, and loving environment for every animal.</p>
+</div>
+
+</section>
+
+<section class="form-section">
+
+<h2>Make a Donation</h2>
+
+<form action="connect_donation.php" method="POST">
+
+<div class="row">
+
+<div class="field">
+<label>Full Name</label>
+<input type="text" name="fullname" required>
+</div>
+
+<div class="field">
+<label>Email Address</label>
+<input type="email" name="email" required>
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="field">
+<label>Donation Amount</label>
+
+<select name="amount" required>
+<option value="">Select amount</option>
+<option value="10">$10</option>
+<option value="25">$25</option>
+<option value="50">$50</option>
+<option value="100">$100</option>
+</select>
+
+</div>
+
+<div class="field">
+
+<label>Donation Type</label>
+
+<select name="type" required>
+<option value="">Select type</option>
+<option value="One-Time Donation">One-Time Donation</option>
+<option value="Monthly Donation">Monthly Donation</option>
+</select>
+
+</div>
+
+</div>
+
+<div class="field">
+
+<label>Message</label>
+<textarea name="message" rows="3"></textarea>
+
+</div>
+
+<button type="submit">Donate Now</button>
+
+</form>
+
+</section>
+
+</main>
+
+<style> 
+    body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+
+    /* Background */
+    background-image: url("https://t3.ftcdn.net/jpg/06/06/19/62/360_F_606196236_O2Rst1DQ16WnWkIAB25Mvu9B6tL1agIG.jpg");
+    background-size: cover;        /* best for full screen */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;  /* smooth scrolling effect */
+
+    /* fallback color */
+    background-color: #f5f7f8;
+}
+
+
+header {
+    background-color: #eef4f8;
+    padding: 45px 20px;
+    text-align: center;
+    border-bottom: 1px solid #dde3e8;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+url("https://images.pexels.com/photos/356378/pexels-photo-356378.jpeg?auto=format%2Ccompress&cs=tinysrgb&dpr=1&w=500");
+
+background-size:cover;
+background-position:center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: #eff1f3;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.1em;
+    color: #f4ebeb;
+}
+</style>
+
+
+<footer>
+❤️ Thank you for your kindness ❤️
+</footer>
+
+</body>
+</html>

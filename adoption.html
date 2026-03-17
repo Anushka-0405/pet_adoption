@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pet Adoption</title>
+
+<style>
+
+.register-top-btn {
+position: fixed;
+top: 20px;
+right: 20px;
+padding: 10px 18px;
+background-color: #6ec1e4;
+color: #fff;
+text-decoration: none;
+font-size: 15px;
+font-weight: 500;
+border-radius: 6px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+z-index: 1000;
+}
+
+.register-top-btn:hover {
+background-color: #5ab3d6;
+}
+
+body {
+margin: 0;
+font-family: "Segoe UI", sans-serif;
+background-image: url("https://images.unsplash.com/photo-1548199973-03cce0bbc87b");
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+header{
+height:350px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+
+/* Background Image */
+background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1548199973-03cce0bbc87b");
+
+background-size:cover;
+background-position:center;
+}
+
+header h1{
+font-size:48px;
+margin-bottom:10px;
+letter-spacing:2px;
+}
+
+header p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.header-btn{
+background:#4CAF50;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.header-btn:hover{
+background:#2e7d32;
+transform:scale(1.05);
+}
+
+.container{
+max-width:700px;
+margin:40px auto;
+background:rgba(255,255,255,0.9);
+border-radius:16px;
+padding:35px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+h2 {
+color: #2e7d32;
+margin-bottom: 20px;
+text-align:center;
+}
+
+label {
+font-weight: 600;
+margin-top: 15px;
+display: block;
+}
+
+input, select, textarea {
+width: 100%;
+padding: 10px;
+margin-top: 6px;
+border-radius: 8px;
+border: 1px solid #ccc;
+font-size: 0.95em;
+}
+
+textarea {
+resize: none;
+}
+
+.row {
+display: flex;
+gap: 15px;
+flex-wrap: wrap;
+}
+
+button {
+margin-top: 25px;
+background: #4caf50;
+color: white;
+border: none;
+padding: 14px;
+width: 100%;
+font-size: 1em;
+border-radius: 10px;
+cursor: pointer;
+transition: background 0.3s;
+}
+
+button:hover {
+background: #43a047;
+}
+
+footer {
+text-align: center;
+padding: 20px;
+color: #777;
+font-size: 0.9em;
+}
+
+</style>
+</head>
+
+<body>
+<header>
+
+<h1>🐾 Find Your Perfect Pet</h1>
+
+<p>Give a loving home to a pet who needs you</p>
+
+<a href="#adopt" class="header-btn">Adopt Now</a>
+
+</header>
+<a href="index.html" class="register-top-btn">Home</a>
+
+<div class="container" id="adopt">
+
+<h2>Adoption Application</h2>
+
+<form action="connect_adoption.php" method="post">
+
+<div class="row">
+<div style="flex:1">
+<label>Full Name</label>
+<input type="text" name="full_name" required>
+</div>
+
+<div style="flex:1">
+<label>Email Address</label>
+<input type="email" name="email" required>
+</div>
+</div>
+
+<div class="row">
+<div style="flex:1">
+<label>Phone Number</label>
+<input type="tel" name="phone" required>
+</div>
+
+<div style="flex:1">
+<label>Select Pet</label>
+<select name="pet" required>
+<option value="">Choose a pet</option>
+<option value="Bella">Bella</option>
+<option value="Milo">Milo</option>
+<option value="Charlie">Charlie</option>
+</select>
+</div>
+</div>
+
+<label>Why do you want to adopt?</label>
+<textarea name="reason" rows="4" required></textarea>
+
+<label>Do you have previous pet experience?</label>
+<select name="experience" required>
+<option value="">Select</option>
+<option value="Yes">Yes</option>
+<option value="No">No</option>
+</select>
+
+<button type="submit">Submit Application</button>
+
+</form>
+
+</div>
+
+<footer>
+© 2026 Pet Adoption Center • Made with care ❤️
+</footer>
+
+</body>
+</html>

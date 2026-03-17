@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Appointments</title>
+    <link rel="stylesheet" href="styleappointment.css">
+</head>
+
+<body>
+
+
+     <a href="index.html" class="register-top-btn">Home</a>
+
+
+     
+<header>
+    <h1>Schedule an Appointment</h1>
+    <p>Book visits, meet-and-greets, or adoption interviews</p>
+</header>
+<style>
+    body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+
+    /* Background */
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20230612/pngtree-cat-and-dog-pets-in-real-pictures-wallpapers-image_2931404.jpg");
+    background-size: cover;        /* best for full screen */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;  /* smooth scrolling effect */
+
+    /* fallback color */
+    background-color: #f5f7f8;
+}
+
+
+header {
+    background-color: #eef4f8;
+    padding: 45px 20px;
+    text-align: center;
+    border-bottom: 1px solid #dde3e8;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1548199973-03cce0bbc87b");
+
+background-size:cover;
+background-position:center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: #eff1f3;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.1em;
+    color: #f4ebeb;
+}
+</style>
+
+<main class="container">
+
+    <section class="info-section">
+        <div class="info-card">
+            <h3>Pet Visit</h3>
+            <p>Meet and spend time with a pet to see if it’s the right fit for your home.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Meet & Greet</h3>
+            <p>Talk with our staff and learn more about care, behavior, and adoption steps.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Adoption Interview</h3>
+            <p>Complete your final interview to prepare for welcoming your new companion.</p>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <h2>Appointment Form</h2>
+
+        <form action="connect_appointment.php" method="POST">
+
+<div class="row">
+<div class="field">
+<label>Full Name</label>
+<input type="text" name="fullname" required>
+</div>
+
+<div class="field">
+<label>Email Address</label>
+<input type="email" name="email" required>
+</div>
+</div>
+
+<div class="row">
+<div class="field">
+<label>Phone Number</label>
+<input type="tel" name="phone" required>
+</div>
+
+<div class="field">
+<label>Appointment Type</label>
+<select name="type" required>
+<option value="">Select</option>
+<option>Pet Visit</option>
+<option>Meet & Greet</option>
+<option>Adoption Interview</option>
+</select>
+</div>
+</div>
+
+<div class="row">
+<div class="field">
+<label>Date</label>
+<input type="date" name="date" required>
+</div>
+
+<div class="field">
+<label>Time</label>
+<input type="time" name="time" required>
+</div>
+</div>
+
+<div class="field">
+<label>Additional Notes</label>
+<textarea name="notes" rows="3"></textarea>
+</div>
+
+<button type="submit">Schedule Appointment</button>
+
+</form>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 Pet Adoption Center
+</footer>
+
+</body>
+</html>

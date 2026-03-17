@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel - Add Pet</title>
+</head>
+
+<body>
+
+<h2>Add New Pet</h2>
+
+<form action="insert_pet.php" method="POST" enctype="multipart/form-data">
+
+<label>Pet Name</label>
+<input type="text" name="pet_name" required><br><br>
+
+<label>Pet Type</label>
+<select name="pet_type">
+<option>Dog</option>
+<option>Cat</option>
+<option>Rabbit</option>
+</select><br><br>
+
+<label>Age</label>
+<input type="number" name="age"><br><br>
+
+<label>Breed</label>
+<input type="text" name="breed"><br><br>
+
+<label>Description</label>
+<textarea name="description"></textarea><br><br>
+
+<label>Pet Image</label>
+<input type="file" name="image"><br><br>
+
+<button type="submit">Add Pet</button>
+
+</form>
+
+</body>
+</html>

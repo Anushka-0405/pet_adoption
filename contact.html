@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us | Pet Adoption System</title>
+    <link rel="stylesheet" href="contact.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+
+    
+   <style>
+    body {
+        background-color: black; 
+      background-image: url("https://img.pikbest.com/wp/202345/cat-dog-pet-and-pets-in-real-pictures-wallpapers_9596134.jpg!bw700");
+      background-size: 100% 100%;       /* makes it fill the screen */
+     background-repeat: no-repeat;
+     background-position: center;
+     margin: 0;
+     height: 100vh;
+    }
+  </style>
+
+
+
+      <a href="index.html" class="register-top-btn">Home</a>
+
+    <div class="contact-container">
+        <h1>Contact Us</h1>
+        <p>Have questions about adoption? We'd love to hear from you 🐾</p>
+
+        <form action="connect_contact.php" method="POST">
+
+<label>Name</label>
+<input type="text" name="name" placeholder="Enter your name" required>
+
+<label>Email</label>
+<input type="email" name="email" placeholder="Enter your email" required>
+
+<label>Message</label>
+<textarea name="message" placeholder="Write your message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+    </div>
+
+</body>
+</html>
